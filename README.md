@@ -1,14 +1,14 @@
+> [!CAUTION]  
+> This project has been deprecated.
+>
+> It's really funny to see how much tools and workflows have evolved since 2024. 
+
 # LLMBuffer
 
 A Neovim plugin that provides a floating window interface for
 interacting LLM models like Claude, GPT-4, and local models using Ollama.
 
 https://github.com/user-attachments/assets/6d8e064b-2f3f-415c-be1a-131696456569
-
-> [!WARNING]  
-> This project is for personal use and in active development. Use at your own risk!
->
-> The code may also be questionable since this is my first time dabbling in lua and plugin development 😅
 
 ## Features
 
